@@ -1,0 +1,9 @@
+export const BRAND_NAME = 'NOVASOCIAL';
+export const CONTACT_EMAIL = 'hello@novasocial.agency';
+export const PHONE_NUMBER = '+1 (555) 555-1234';
+export const ADDRESS = '123 Market St, San Francisco, CA';
+export const CITY = 'San Francisco';
+export const COUNTRY = 'USA';
+export const CALENDLY_URL = 'https://calendly.com/novasocial/intro';
+export const CANONICAL_URL = 'https://www.novasocial.agency';
+export const OG_IMAGE_URL = `${CANONICAL_URL}/og-image.jpg`;
